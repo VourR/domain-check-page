@@ -1,0 +1,23 @@
+export interface KeywordGroup {
+  name: string
+  keywords: string[]
+}
+
+export const JUDOL_KEYWORDS = [
+  "slot", "togel", "casino", "judi", "gacor", "jackpot", "sbobet", "bet",
+  "pragmatic", "pg soft", "habanero", "joker123", "spadegaming", "microgaming",
+  "maxwin", "scatter", "rtp", "freespin", "wild", "toto",
+  "live draw", "poker", "baccarat", "roulette", "blackjack", "sicbo",
+  "gacor hari ini", "link alternatif", "situs slot", "slot online", "togel online", "casino online",
+]
+
+export const DEFACE_KEYWORDS = [
+  "hacked by", "defaced by", "owned by", "pwned", "hack3d",
+  "cyber team", "muslim hackers", "indonesian hacker", "anonymous",
+  "bd team", "killer", "attacker", "security breach",
+]
+
+export const DEFAULT_KEYWORD_GROUPS: KeywordGroup[] = [
+  { name: "Judol/SEO spam", keywords: JUDOL_KEYWORDS },
+  { name: "Defacement", keywords: DEFACE_KEYWORDS },
+]
